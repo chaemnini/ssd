@@ -1,0 +1,6 @@
+{
+  "name": "Sungsimdang Bakery",
+  "description": "Premium brand showcase and order platform for Daejeon's heritage bakery, Sungsimdang, utilizing editorial high-contrast typography and minimalist layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Newsreader", ui-serif, serif;
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-ochre: #C86A3D;
+  --color-slate-grey: #4A5568;
+  --color-off-white: #F9F8F6;
+  --color-charcoal: #1A202C;
+  --color-warm-gray: #E5E5E1;
+}
+
+@utility vertical-text {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-off-white);
+    color: var(--color-charcoal);
+  }
+}
+
